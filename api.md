@@ -1,0 +1,1 @@
+GET /api/health; GET /api/reports; POST /api/reports JSON title/description/latitude/longitude; PATCH /api/reports/{id}/status JSON status. AI service GET /health and POST /detect multipart image. Current report storage is in-memory demo; connect JDBC for persistence.

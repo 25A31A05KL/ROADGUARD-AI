@@ -1,0 +1,1 @@
+fastapi==0.115.4\nuvicorn[standard]==0.32.0\npython-multipart==0.0.17\n
